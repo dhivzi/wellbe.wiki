@@ -30,7 +30,3 @@
 |最后一次        =
 |星数        =
 }}
-</pre></noinclude>
-<noinclude>
-[[Category:信息框模板]]
-</noinclude>
