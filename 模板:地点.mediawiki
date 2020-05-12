@@ -1,0 +1,36 @@
+{| class="wikitable" | style="float:right; margin-left: 10px;"
+|-
+! colspan="2" style="text-align: center;" width="250" | {{{地名|？}}}
+|-
+| colspan="2" | [[文件:{{{图片名(有后缀)|？}}}|center|frameless]]<small>拍摄于{{{拍摄日|？}}}</small>
+|-
+| width="100" | <small>所属国家 || <small>{{{国家|？}}}</small>
+|-
+| <small>省份 || <small>{{{省份|？}}}</small>
+|-
+| <small>城市 || <small>{{{城市|？}}}</small>
+|-
+| <small>首次前往时间 || <small>{{{首次到达|？}}}</small>
+|-
+| <small>去过次数 || <small>{{{次数|？}}}</small>
+|-
+| <small>最后一次前往时间 || <small>{{{最后一次|？}}}</small>
+|-
+| <small>推荐星数 || <small>{{{星数|？}}}</small>
+|}<noinclude><pre>
+{{地点
+|地名        =
+|图片名(有后缀) =
+|拍摄日        =
+|国家        =
+|省份        =
+|城市        =
+|首次到达        =
+|次数        =
+|最后一次        =
+|星数        =
+}}
+</pre></noinclude>
+<noinclude>
+[[Category:信息框模板]]
+</noinclude>
